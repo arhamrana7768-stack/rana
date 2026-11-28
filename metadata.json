@@ -1,0 +1,6 @@
+{
+  "name": "Rana Raheel Photo State & Photo Studio Harnoli",
+  "description": "Online service catalog, instant price calculator, and WhatsApp order portal for Rana Raheel Photo State & Photo Studio in Harnoli, Mianwali.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
